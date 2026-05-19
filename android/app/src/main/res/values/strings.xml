@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">一拍就知道</string>
+    <string name="title_activity_main">一拍就知道</string>
+    <string name="package_name">com.yipai.app</string>
+    <string name="custom_url_scheme">com.yipai.app</string>
+</resources>
